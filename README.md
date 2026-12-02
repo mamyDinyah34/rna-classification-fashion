@@ -93,7 +93,3 @@ Au lancement, vérifiez que l'affichage indique 1600 images d'entraînement et 2
 
 <img width="628" height="556" alt="Capture d’écran du 2026-12-02 23-16-13" src="https://github.com/user-attachments/assets/25b78fc6-5c96-46c0-add8-528514990824" />
 
-
-## Crédits
-
-- Fashion-MNIST : Xiao, Rasul, Vollgraf, *Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms*, 2017 ([arXiv:1708.07747](https://arxiv.org/abs/1708.07747)).
